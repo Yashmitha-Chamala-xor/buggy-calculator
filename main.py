@@ -6,15 +6,15 @@ def add(a: float, b: float) -> float:
 
 
 def subtract(a: float, b: float) -> float:
-    return a + b  # Intentional bug: subtraction uses addition.
+    return a - b
 
 
 def multiply(a: float, b: float) -> float:
-    return a + b  # Intentional bug: multiplication uses addition.
+    return a * b
 
 
 def divide(a: float, b: float) -> float:
-    return b / a  # Intentional bug: operands are reversed.
+    return a / b
 
 
 def main() -> None:
